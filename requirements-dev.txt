@@ -9,15 +9,15 @@ pytest==9.2.0
 pytest-asyncio==1.5.0  # Updated for Python 3.12 event loop compatibility
 pytest-cov==7.1.0
 pytest-mock==3.17.0
-coverage==7.17.5
-httpx2==2.16.2  # starlette.testclient backend; plain httpx triggers a StarletteDeprecationWarning
+coverage==7.18.0
+httpx2==2.17.0  # starlette.testclient backend; plain httpx triggers a StarletteDeprecationWarning
 
 # Code Quality
 black==26.10.1  # Code formatting - Updated for Python 3.12
 flake8==7.5.0   # Linting
 isort==9.0.2   # Import sorting
 mypy==2.4.1     # Type checking - Updated for Python 3.12
-pylint==4.1.4   # Advanced linting
+pylint==4.1.5   # Advanced linting
 
 # Development Tools
 ipython==9.19.1  # Enhanced Python shell
@@ -32,6 +32,6 @@ mkdocs-material==9.8.2
 sqlalchemy-utils==0.43.0
 
 # Testing Utilities
-faker==40.63.0  # Generate test data
+faker==40.69.0  # Generate test data
 freezegun==1.5.5  # Mock datetime (1.5+ required for Python 3.13)
 responses==0.26.3  # Mock HTTP requests
